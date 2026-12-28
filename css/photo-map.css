@@ -1,48 +1,121 @@
+/* Give the map the full width of the header */
+.main:has(#photo-map) {
+  max-width: calc(var(--nav-width) + var(--gap) * 2);
+}
+
+.post-content .photo-map-help {
+  margin-bottom: 16px;
+  color: var(--secondary);
+}
+
 #photo-map {
   width: 100%;
   height: 70vh;
   min-height: 500px;
-  border-radius: 12px;
+  border-radius: 4px;
   overflow: hidden;
+  z-index: 0; /* keep the map controls below the site header */
+  background: #d9dcdd;
 }
 
-/* --- CUSTOM MARKER --- */
-.emoji-marker {
-  background: transparent;
-  border: none;
-  font-size: 20px;
-  line-height: 20px; /* Match the iconSize height to vertically center */
-  text-align: center; /* Horizontally center */
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-shadow: 0px 2px 4px rgba(0,0,0,0.4); 
+/* --- BACKGROUND MAP: muted, so the heat stands out --- */
+.photo-map-tiles {
+  filter: grayscale(1) contrast(0.8) brightness(1.08);
+}
+
+[data-theme="dark"] #photo-map {
+  background: #2b2d2e;
+}
+
+[data-theme="dark"] .photo-map-tiles {
+  filter: invert(1) grayscale(1) contrast(0.8) brightness(0.9);
+}
+
+[data-theme="dark"] #photo-map .leaflet-bar a {
+  background: var(--entry);
+  border-color: var(--border);
+  color: var(--primary);
+}
+
+[data-theme="dark"] #photo-map .leaflet-control-attribution {
+  background: rgba(29, 30, 32, 0.8);
+  color: var(--secondary);
+}
+
+[data-theme="dark"] #photo-map .leaflet-control-attribution a {
+  color: var(--content);
+}
+
+/* --- HEAT --- */
+.photo-map-heat {
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: none !important;
+  pointer-events: none;
+}
+
+/* Invisible until you point at it or reach it with the keyboard */
+.photo-spot {
+  border: 2px solid transparent;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.photo-spot:hover {
+  border-color: rgba(255, 255, 255, 0.9);
+}
+
+.photo-spot:focus-visible {
+  outline: 3px solid var(--primary);
 }
 
 /* --- MINIMAL BORDER POPUP --- */
-
-/* 1. Give the white wrapper a tiny padding to act as a thin border */
 .minimal-popup .leaflet-popup-content-wrapper {
-  padding: 3px; 
+  padding: 3px;
   border-radius: 5px;
 }
 
-/* 2. Remove Leaflet's default massive margins */
-.minimal-popup .leaflet-popup-content {
-  margin: 6px !important;
-  line-height: 0; 
+.minimal-popup .leaflet-popup-content-wrapper,
+.minimal-popup .leaflet-popup-tip {
+  background: var(--entry);
+  color: var(--primary);
 }
 
-/* 3. Set your 25% larger image size */
+/* Remove Leaflet's default margins */
+.minimal-popup .leaflet-popup-content {
+  margin: 6px !important;
+}
+
 .minimal-popup img {
   width: 225px;
   height: 225px;
+  margin: 0;
   object-fit: cover;
   display: block;
-  border-radius: 8px; /* Slightly smaller than wrapper's 8px to nest cleanly */
+  border-radius: 4px;
 }
 
-/* 4. Ensure it is perfectly opaque */
-.leaflet-popup.minimal-popup {
-  opacity: 1 !important;
+.photo-view-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.photo-view-bar button {
+  padding: 4px 8px;
+  border-radius: 4px;
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.photo-view-bar button:hover {
+  background: var(--tertiary);
+}
+
+.photo-view-bar button:focus-visible {
+  outline: 2px solid var(--primary);
 }

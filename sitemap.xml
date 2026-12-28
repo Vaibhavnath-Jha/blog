@@ -2,63 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://blog.vaibhavnath.in/posts/2025/09/degoogling-my-life/</loc>
+    <loc>https://vaibhavnath.in/projects/quantum-classical-benchmarking/</loc>
+  </url><url>
+    <loc>https://vaibhavnath.in/projects/gdxviewer/</loc>
+  </url><url>
+    <loc>https://vaibhavnath.in/projects/optimization-apps/</loc>
+  </url><url>
+    <loc>https://vaibhavnath.in/projects/capacitated-lot-sizing/</loc>
+  </url><url>
+    <loc>https://vaibhavnath.in/projects/injection-moulding-lot-sizing/</loc>
+  </url><url>
+    <loc>https://vaibhavnath.in/projects/time-series-forecasting/</loc>
+  </url><url>
+    <loc>https://vaibhavnath.in/projects/car-driving-choices/</loc>
+  </url><url>
+    <loc>https://vaibhavnath.in/projects/self-hosted-cloud/</loc>
+  </url><url>
+    <loc>https://vaibhavnath.in/projects/k-means-clustering/</loc>
+  </url><url>
+    <loc>https://vaibhavnath.in/projects/linear-perceptron/</loc>
+  </url><url>
+    <loc>https://vaibhavnath.in/projects/games-vs-movies/</loc>
+  </url><url>
+    <loc>https://vaibhavnath.in/posts/</loc>
     <lastmod>2025-09-21T13:05:21+02:00</lastmod>
   </url><url>
-    <loc>https://blog.vaibhavnath.in/tags/hetzner/</loc>
+    <loc>https://vaibhavnath.in/posts/2025/09/degoogling-my-life/</loc>
     <lastmod>2025-09-21T13:05:21+02:00</lastmod>
   </url><url>
-    <loc>https://blog.vaibhavnath.in/tags/homelab/</loc>
+    <loc>https://vaibhavnath.in/</loc>
     <lastmod>2025-09-21T13:05:21+02:00</lastmod>
   </url><url>
-    <loc>https://blog.vaibhavnath.in/posts/</loc>
-    <lastmod>2025-09-21T13:05:21+02:00</lastmod>
-  </url><url>
-    <loc>https://blog.vaibhavnath.in/tags/proxmox/</loc>
-    <lastmod>2025-09-21T13:05:21+02:00</lastmod>
-  </url><url>
-    <loc>https://blog.vaibhavnath.in/tags/</loc>
-    <lastmod>2025-09-21T13:05:21+02:00</lastmod>
-  </url><url>
-    <loc>https://blog.vaibhavnath.in/tags/tech/</loc>
-    <lastmod>2025-09-21T13:05:21+02:00</lastmod>
-  </url><url>
-    <loc>https://blog.vaibhavnath.in/</loc>
-    <lastmod>2025-09-21T13:05:21+02:00</lastmod>
-  </url><url>
-    <loc>https://blog.vaibhavnath.in/tags/europe/</loc>
+    <loc>https://vaibhavnath.in/posts/2025/08/trip-to-salzburg-hallstatt/</loc>
     <lastmod>2025-08-24T13:57:49+02:00</lastmod>
   </url><url>
-    <loc>https://blog.vaibhavnath.in/posts/2025/08/trip-to-salzburg-hallstatt/</loc>
-    <lastmod>2025-08-24T13:57:49+02:00</lastmod>
-  </url><url>
-    <loc>https://blog.vaibhavnath.in/tags/vacation/</loc>
-    <lastmod>2025-08-24T13:57:49+02:00</lastmod>
-  </url><url>
-    <loc>https://blog.vaibhavnath.in/tags/wallpaper/</loc>
-    <lastmod>2025-08-24T13:57:49+02:00</lastmod>
-  </url><url>
-    <loc>https://blog.vaibhavnath.in/posts/2025/05/apex-domain-and-dns/</loc>
+    <loc>https://vaibhavnath.in/posts/2025/05/apex-domain-and-dns/</loc>
     <lastmod>2025-05-27T20:22:26+02:00</lastmod>
   </url><url>
-    <loc>https://blog.vaibhavnath.in/tags/dns/</loc>
-    <lastmod>2025-05-27T20:22:26+02:00</lastmod>
-  </url><url>
-    <loc>https://blog.vaibhavnath.in/tags/hugo/</loc>
-    <lastmod>2025-05-27T20:22:26+02:00</lastmod>
-  </url><url>
-    <loc>https://blog.vaibhavnath.in/tags/first/</loc>
+    <loc>https://vaibhavnath.in/posts/2024/11/setting-up-the-blog-page/</loc>
     <lastmod>2025-05-19T23:09:06+02:00</lastmod>
   </url><url>
-    <loc>https://blog.vaibhavnath.in/posts/2024/11/setting-up-the-blog-page/</loc>
-    <lastmod>2025-05-19T23:09:06+02:00</lastmod>
+    <loc>https://vaibhavnath.in/map/</loc>
   </url><url>
-    <loc>https://blog.vaibhavnath.in/archives/</loc>
+    <loc>https://vaibhavnath.in/projects/</loc>
   </url><url>
-    <loc>https://blog.vaibhavnath.in/categories/</loc>
-  </url><url>
-    <loc>https://blog.vaibhavnath.in/map/</loc>
-  </url><url>
-    <loc>https://blog.vaibhavnath.in/search/</loc>
+    <loc>https://vaibhavnath.in/resume/</loc>
   </url>
 </urlset>

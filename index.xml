@@ -1,47 +1,41 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>VJBlogs</title>
-    <link>https://blog.vaibhavnath.in/</link>
-    <description>Recent content on VJBlogs</description>
+    <title>VJ.solve()</title>
+    <link>https://vaibhavnath.in/</link>
+    <description>Vaibhavnath Jha is an Operations Research Analyst in Germany. Optimization projects with GAMS and Python, resume and blog.</description>
     <generator>Hugo</generator>
-    <language>en-us</language>
+    <language>en-US</language>
+    <copyright>Vaibhavnath Jha</copyright>
     <lastBuildDate>Sun, 21 Sep 2025 13:05:21 +0200</lastBuildDate>
-    <atom:link href="https://blog.vaibhavnath.in/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://vaibhavnath.in/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Degoogling my life - Part I</title>
-      <link>https://blog.vaibhavnath.in/posts/2025/09/degoogling-my-life/</link>
+      <link>https://vaibhavnath.in/posts/2025/09/degoogling-my-life/</link>
       <pubDate>Sun, 21 Sep 2025 13:05:21 +0200</pubDate>
-      <guid>https://blog.vaibhavnath.in/posts/2025/09/degoogling-my-life/</guid>
+      <guid>https://vaibhavnath.in/posts/2025/09/degoogling-my-life/</guid>
       <description>This is my journey of getting independence from the data overlords at Google, one service at a time.</description>
     </item>
     <item>
       <title>Trip to Salzburg and Hallstatt</title>
-      <link>https://blog.vaibhavnath.in/posts/2025/08/trip-to-salzburg-hallstatt/</link>
+      <link>https://vaibhavnath.in/posts/2025/08/trip-to-salzburg-hallstatt/</link>
       <pubDate>Sun, 24 Aug 2025 13:57:49 +0200</pubDate>
-      <guid>https://blog.vaibhavnath.in/posts/2025/08/trip-to-salzburg-hallstatt/</guid>
+      <guid>https://vaibhavnath.in/posts/2025/08/trip-to-salzburg-hallstatt/</guid>
       <description>A four day trip to the Musical town Salzburg and the picturesque Hallstatt, Austria.</description>
     </item>
     <item>
       <title>Apex Domain and DNS</title>
-      <link>https://blog.vaibhavnath.in/posts/2025/05/apex-domain-and-dns/</link>
+      <link>https://vaibhavnath.in/posts/2025/05/apex-domain-and-dns/</link>
       <pubDate>Tue, 27 May 2025 20:22:26 +0200</pubDate>
-      <guid>https://blog.vaibhavnath.in/posts/2025/05/apex-domain-and-dns/</guid>
+      <guid>https://vaibhavnath.in/posts/2025/05/apex-domain-and-dns/</guid>
       <description>Using Hetzner&amp;rsquo;s name server instead of GoDaddy and re-directing the apex domain to this site.</description>
     </item>
     <item>
       <title>Hello World</title>
-      <link>https://blog.vaibhavnath.in/posts/2024/11/setting-up-the-blog-page/</link>
+      <link>https://vaibhavnath.in/posts/2024/11/setting-up-the-blog-page/</link>
       <pubDate>Mon, 19 May 2025 23:09:06 +0200</pubDate>
-      <guid>https://blog.vaibhavnath.in/posts/2024/11/setting-up-the-blog-page/</guid>
+      <guid>https://vaibhavnath.in/posts/2024/11/setting-up-the-blog-page/</guid>
       <description>Setting up the blog page and tackling few challenges on the way to make it work.</description>
-    </item>
-    <item>
-      <title>Map</title>
-      <link>https://blog.vaibhavnath.in/map/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://blog.vaibhavnath.in/map/</guid>
-      <description>Photo map</description>
     </item>
   </channel>
 </rss>

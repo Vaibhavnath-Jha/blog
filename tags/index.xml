@@ -1,81 +1,82 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Tags on VJBlogs</title>
-    <link>https://blog.vaibhavnath.in/tags/</link>
-    <description>Recent content in Tags on VJBlogs</description>
+    <title>Tags | VJ.solve()</title>
+    <link>https://vaibhavnath.in/tags/</link>
+    <description>All topics on the blog.</description>
     <generator>Hugo</generator>
-    <language>en-us</language>
+    <language>en-US</language>
+    <copyright>Vaibhavnath Jha</copyright>
     <lastBuildDate>Sun, 21 Sep 2025 13:05:21 +0200</lastBuildDate>
-    <atom:link href="https://blog.vaibhavnath.in/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://vaibhavnath.in/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hetzner</title>
-      <link>https://blog.vaibhavnath.in/tags/hetzner/</link>
+      <link>https://vaibhavnath.in/tags/hetzner/</link>
       <pubDate>Sun, 21 Sep 2025 13:05:21 +0200</pubDate>
-      <guid>https://blog.vaibhavnath.in/tags/hetzner/</guid>
+      <guid>https://vaibhavnath.in/tags/hetzner/</guid>
       <description></description>
     </item>
     <item>
       <title>Homelab</title>
-      <link>https://blog.vaibhavnath.in/tags/homelab/</link>
+      <link>https://vaibhavnath.in/tags/homelab/</link>
       <pubDate>Sun, 21 Sep 2025 13:05:21 +0200</pubDate>
-      <guid>https://blog.vaibhavnath.in/tags/homelab/</guid>
+      <guid>https://vaibhavnath.in/tags/homelab/</guid>
       <description></description>
     </item>
     <item>
       <title>Proxmox</title>
-      <link>https://blog.vaibhavnath.in/tags/proxmox/</link>
+      <link>https://vaibhavnath.in/tags/proxmox/</link>
       <pubDate>Sun, 21 Sep 2025 13:05:21 +0200</pubDate>
-      <guid>https://blog.vaibhavnath.in/tags/proxmox/</guid>
+      <guid>https://vaibhavnath.in/tags/proxmox/</guid>
       <description></description>
     </item>
     <item>
       <title>Tech</title>
-      <link>https://blog.vaibhavnath.in/tags/tech/</link>
+      <link>https://vaibhavnath.in/tags/tech/</link>
       <pubDate>Sun, 21 Sep 2025 13:05:21 +0200</pubDate>
-      <guid>https://blog.vaibhavnath.in/tags/tech/</guid>
+      <guid>https://vaibhavnath.in/tags/tech/</guid>
       <description></description>
     </item>
     <item>
       <title>Europe</title>
-      <link>https://blog.vaibhavnath.in/tags/europe/</link>
+      <link>https://vaibhavnath.in/tags/europe/</link>
       <pubDate>Sun, 24 Aug 2025 13:57:49 +0200</pubDate>
-      <guid>https://blog.vaibhavnath.in/tags/europe/</guid>
+      <guid>https://vaibhavnath.in/tags/europe/</guid>
       <description></description>
     </item>
     <item>
       <title>Vacation</title>
-      <link>https://blog.vaibhavnath.in/tags/vacation/</link>
+      <link>https://vaibhavnath.in/tags/vacation/</link>
       <pubDate>Sun, 24 Aug 2025 13:57:49 +0200</pubDate>
-      <guid>https://blog.vaibhavnath.in/tags/vacation/</guid>
+      <guid>https://vaibhavnath.in/tags/vacation/</guid>
       <description></description>
     </item>
     <item>
       <title>Wallpaper</title>
-      <link>https://blog.vaibhavnath.in/tags/wallpaper/</link>
+      <link>https://vaibhavnath.in/tags/wallpaper/</link>
       <pubDate>Sun, 24 Aug 2025 13:57:49 +0200</pubDate>
-      <guid>https://blog.vaibhavnath.in/tags/wallpaper/</guid>
+      <guid>https://vaibhavnath.in/tags/wallpaper/</guid>
       <description></description>
     </item>
     <item>
       <title>DNS</title>
-      <link>https://blog.vaibhavnath.in/tags/dns/</link>
+      <link>https://vaibhavnath.in/tags/dns/</link>
       <pubDate>Tue, 27 May 2025 20:22:26 +0200</pubDate>
-      <guid>https://blog.vaibhavnath.in/tags/dns/</guid>
+      <guid>https://vaibhavnath.in/tags/dns/</guid>
       <description></description>
     </item>
     <item>
       <title>Hugo</title>
-      <link>https://blog.vaibhavnath.in/tags/hugo/</link>
+      <link>https://vaibhavnath.in/tags/hugo/</link>
       <pubDate>Tue, 27 May 2025 20:22:26 +0200</pubDate>
-      <guid>https://blog.vaibhavnath.in/tags/hugo/</guid>
+      <guid>https://vaibhavnath.in/tags/hugo/</guid>
       <description></description>
     </item>
     <item>
       <title>First</title>
-      <link>https://blog.vaibhavnath.in/tags/first/</link>
+      <link>https://vaibhavnath.in/tags/first/</link>
       <pubDate>Mon, 19 May 2025 23:09:06 +0200</pubDate>
-      <guid>https://blog.vaibhavnath.in/tags/first/</guid>
+      <guid>https://vaibhavnath.in/tags/first/</guid>
       <description></description>
     </item>
   </channel>

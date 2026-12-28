@@ -1,18 +1,19 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Homelab on VJBlogs</title>
-    <link>https://blog.vaibhavnath.in/tags/homelab/</link>
-    <description>Recent content in Homelab on VJBlogs</description>
+    <title>Homelab | VJ.solve()</title>
+    <link>https://vaibhavnath.in/tags/homelab/</link>
+    <description>Posts about Homelab by Vaibhavnath Jha.</description>
     <generator>Hugo</generator>
-    <language>en-us</language>
+    <language>en-US</language>
+    <copyright>Vaibhavnath Jha</copyright>
     <lastBuildDate>Sun, 21 Sep 2025 13:05:21 +0200</lastBuildDate>
-    <atom:link href="https://blog.vaibhavnath.in/tags/homelab/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://vaibhavnath.in/tags/homelab/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Degoogling my life - Part I</title>
-      <link>https://blog.vaibhavnath.in/posts/2025/09/degoogling-my-life/</link>
+      <link>https://vaibhavnath.in/posts/2025/09/degoogling-my-life/</link>
       <pubDate>Sun, 21 Sep 2025 13:05:21 +0200</pubDate>
-      <guid>https://blog.vaibhavnath.in/posts/2025/09/degoogling-my-life/</guid>
+      <guid>https://vaibhavnath.in/posts/2025/09/degoogling-my-life/</guid>
       <description>This is my journey of getting independence from the data overlords at Google, one service at a time.</description>
     </item>
   </channel>

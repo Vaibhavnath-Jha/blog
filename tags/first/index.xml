@@ -1,18 +1,19 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>First on VJBlogs</title>
-    <link>https://blog.vaibhavnath.in/tags/first/</link>
-    <description>Recent content in First on VJBlogs</description>
+    <title>First | VJ.solve()</title>
+    <link>https://vaibhavnath.in/tags/first/</link>
+    <description>Posts about First by Vaibhavnath Jha.</description>
     <generator>Hugo</generator>
-    <language>en-us</language>
+    <language>en-US</language>
+    <copyright>Vaibhavnath Jha</copyright>
     <lastBuildDate>Mon, 19 May 2025 23:09:06 +0200</lastBuildDate>
-    <atom:link href="https://blog.vaibhavnath.in/tags/first/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://vaibhavnath.in/tags/first/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hello World</title>
-      <link>https://blog.vaibhavnath.in/posts/2024/11/setting-up-the-blog-page/</link>
+      <link>https://vaibhavnath.in/posts/2024/11/setting-up-the-blog-page/</link>
       <pubDate>Mon, 19 May 2025 23:09:06 +0200</pubDate>
-      <guid>https://blog.vaibhavnath.in/posts/2024/11/setting-up-the-blog-page/</guid>
+      <guid>https://vaibhavnath.in/posts/2024/11/setting-up-the-blog-page/</guid>
       <description>Setting up the blog page and tackling few challenges on the way to make it work.</description>
     </item>
   </channel>
